@@ -8,4 +8,4 @@ An interactive 3D kitchen / electronics workshop portfolio. React, TypeScript, V
 - Avoid React state updates on every animation frame. Dispose GPU resources. Respect reduced motion and hidden tabs.
 - Keep keyboard events out of form controls, cards, and dialogs. Clear held movement on blur or mode change.
 - Test movement boundaries and DSP math. Run pnpm build and pnpm test before committing.
-- Keep the repository private. Never commit .vercel, .env files, node_modules, screenshots containing private UI, or generated build output.
+- The repository is public at the owner's request. Never commit .vercel, .env files, node_modules, screenshots containing private UI, or generated build output.

@@ -1,5 +1,7 @@
 # Kirtan Tank — After Hours
 
+[Mac setup runbook](RUNBOOK.md): subscriptions, Homebrew, Warp, Claude Code, Codex, GitHub, and Vercel login.
+
 An explorable studio apartment: corner electronics bench, kitchen, bedroom, living area, and a roaming bunny. React, TypeScript, Vite, React Three Fiber, and Three.js. Geometry, textures, TV animation, and the San José window illustration are generated locally; there are no model downloads or remote asset dependencies.
 
 ## Run
@@ -56,4 +58,4 @@ The floor plan separates the corner workstation and kitchen from the bedroom and
 
 ## Deploy
 
-The GitHub repository must remain private. Vercel builds with `pnpm build` and serves `dist`. No backend or environment secrets are required. `.vercel`, `.env*`, build output, dependency folders, and test artifacts remain ignored.
+The source is public at [aperswal/kirtantank](https://github.com/aperswal/kirtantank). Vercel builds with `pnpm build` and serves `dist`. No backend or environment secrets are required. `.vercel`, `.env*`, build output, dependency folders, and test artifacts remain ignored.
